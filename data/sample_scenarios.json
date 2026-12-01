@@ -1,0 +1,248 @@
+{
+  "metadata": {
+    "data_label": "SIMULATED",
+    "notice": "All incidents, NavIC receiver samples, rescue teams, relief centres, and hospitals in this file are SIMULATED demonstration data for hackathon testing only. They do not represent live satellite feeds or real-time emergency deployments."
+  },
+  "incidents": [
+    {
+      "incident_id": "INC-2026-001",
+      "title": "Brahmaputra Embankment Overflow Sector A (SIMULATED)",
+      "disaster_type": "Flood",
+      "reported_severity": 4,
+      "urgency": "Immediate",
+      "detected_people": 42,
+      "detected_vehicles": 6,
+      "road_accessibility": "Severely Restricted",
+      "field_notes": "Simulated rising floodwaters submerging low-lying access road; residents gathered on rooftops awaiting boat evacuation.",
+      "navic_payload": {
+        "receiver_id": "SIM-NAVIC-RX-101",
+        "source_type": "SIMULATED_NAVIC",
+        "latitude": 26.1832,
+        "longitude": 91.7458,
+        "altitude_m": 54.0,
+        "timestamp_utc": "2026-12-01T04:15:00Z",
+        "quality_metadata": {
+          "fix_status": "SIMULATED_3D_FIX",
+          "pdop_reported": 1.8,
+          "note": "Simulated demonstration metadata only; not live satellite telemetry."
+        }
+      }
+    },
+    {
+      "incident_id": "INC-2026-002",
+      "title": "Kutch Faultline Settlement Zone B (SIMULATED)",
+      "disaster_type": "Earthquake",
+      "reported_severity": 5,
+      "urgency": "Immediate",
+      "detected_people": 65,
+      "detected_vehicles": 9,
+      "road_accessibility": "Blocked / Cut Off",
+      "field_notes": "Simulated strong tremor reported with debris blocking primary approach road and urgent medical triage needed.",
+      "navic_payload": {
+        "receiver_id": "SIM-NAVIC-RX-102",
+        "source_type": "SIMULATED_NAVIC",
+        "latitude": 23.2517,
+        "longitude": 69.6693,
+        "altitude_m": 112.5,
+        "timestamp_utc": "2026-12-01T04:22:00Z",
+        "quality_metadata": {
+          "fix_status": "SIMULATED_3D_FIX",
+          "pdop_reported": 1.5,
+          "note": "Simulated demonstration metadata only; not live satellite telemetry."
+        }
+      }
+    },
+    {
+      "incident_id": "INC-2026-003",
+      "title": "Coastal Cyclone Corridor C (SIMULATED)",
+      "disaster_type": "Cyclone",
+      "reported_severity": 4,
+      "urgency": "High",
+      "detected_people": 28,
+      "detected_vehicles": 4,
+      "road_accessibility": "Partially Blocked",
+      "field_notes": "Simulated high wind gusts, fallen utility poles, and coastal surge delaying ground transport.",
+      "navic_payload": {
+        "receiver_id": "SIM-NAVIC-RX-103",
+        "source_type": "SIMULATED_NAVIC",
+        "latitude": 19.8135,
+        "longitude": 85.8312,
+        "altitude_m": 9.2,
+        "timestamp_utc": "2026-12-01T04:28:00Z",
+        "quality_metadata": {
+          "fix_status": "SIMULATED_2D_FIX",
+          "pdop_reported": 2.4,
+          "note": "Simulated demonstration metadata only; not live satellite telemetry."
+        }
+      }
+    },
+    {
+      "incident_id": "INC-2026-004",
+      "title": "Godavari Basin Market Crossing D (SIMULATED)",
+      "disaster_type": "Flood",
+      "reported_severity": 3,
+      "urgency": "High",
+      "detected_people": 19,
+      "detected_vehicles": 11,
+      "road_accessibility": "Partially Blocked",
+      "field_notes": "Simulated knee-deep waterlogging slowing vehicle movement near market junction.",
+      "navic_payload": {
+        "receiver_id": "SIM-NAVIC-RX-104",
+        "source_type": "SIMULATED_NAVIC",
+        "latitude": 17.0005,
+        "longitude": 81.804,
+        "altitude_m": 18.0,
+        "timestamp_utc": "2026-12-01T04:33:00Z",
+        "quality_metadata": {
+          "fix_status": "SIMULATED_3D_FIX",
+          "pdop_reported": 1.9,
+          "note": "Simulated demonstration metadata only; not live satellite telemetry."
+        }
+      }
+    },
+    {
+      "incident_id": "INC-2026-005",
+      "title": "Himachal Valley Slope Sector E (SIMULATED)",
+      "disaster_type": "Earthquake",
+      "reported_severity": 2,
+      "urgency": "Moderate",
+      "detected_people": 8,
+      "detected_vehicles": 3,
+      "road_accessibility": "Clear",
+      "field_notes": "Simulated minor seismic shaking reported; access route remains passable for inspection.",
+      "navic_payload": {
+        "receiver_id": "SIM-NAVIC-RX-105",
+        "source_type": "SIMULATED_NAVIC",
+        "latitude": 31.7087,
+        "longitude": 76.932,
+        "altitude_m": 764.0,
+        "timestamp_utc": "2026-12-01T04:40:00Z",
+        "quality_metadata": {
+          "fix_status": "SIMULATED_3D_FIX",
+          "pdop_reported": 2.1,
+          "note": "Simulated demonstration metadata only; not live satellite telemetry."
+        }
+      }
+    }
+  ],
+  "rescue_teams": [
+    {
+      "team_id": "TEAM-NDRF-01",
+      "name": "NDRF Swift Water Boat Unit 1 (SIMULATED)",
+      "specialty": "Flood",
+      "capabilities": ["Flood", "Cyclone"],
+      "capacity_people": 50,
+      "available": true,
+      "latitude": 26.1445,
+      "longitude": 91.7362,
+      "base_name": "Simulated Assam Staging Base"
+    },
+    {
+      "team_id": "TEAM-USAR-02",
+      "name": "Urban Search & Rescue Unit 2 (SIMULATED)",
+      "specialty": "Earthquake",
+      "capabilities": ["Earthquake", "Cyclone"],
+      "capacity_people": 75,
+      "available": true,
+      "latitude": 23.2419,
+      "longitude": 69.6669,
+      "base_name": "Simulated Kutch Staging Base"
+    },
+    {
+      "team_id": "TEAM-CYC-03",
+      "name": "Coastal Cyclone & Power Clearing Unit 3 (SIMULATED)",
+      "specialty": "Cyclone",
+      "capabilities": ["Cyclone", "Flood"],
+      "capacity_people": 45,
+      "available": true,
+      "latitude": 19.85,
+      "longitude": 85.82,
+      "base_name": "Simulated Coastal Relief Hub"
+    },
+    {
+      "team_id": "TEAM-MED-04",
+      "name": "Rapid Multi-Hazard Medical Team 4 (SIMULATED)",
+      "specialty": "Multi-Hazard",
+      "capabilities": ["Flood", "Earthquake", "Cyclone"],
+      "capacity_people": 40,
+      "available": true,
+      "latitude": 17.05,
+      "longitude": 81.78,
+      "base_name": "Simulated Delta Response Camp"
+    }
+  ],
+  "facilities": [
+    {
+      "facility_id": "FAC-HOSP-01",
+      "name": "Simulated Regional Trauma Center - Northeast",
+      "facility_type": "Hospital",
+      "latitude": 26.158,
+      "longitude": 91.771,
+      "capacity": 120,
+      "data_label": "SIMULATED"
+    },
+    {
+      "facility_id": "FAC-REL-01",
+      "name": "Simulated Flood Relief Shelter - Assam",
+      "facility_type": "Relief Centre",
+      "latitude": 26.195,
+      "longitude": 91.71,
+      "capacity": 350,
+      "data_label": "SIMULATED"
+    },
+    {
+      "facility_id": "FAC-HOSP-02",
+      "name": "Simulated District Emergency Hospital - Kutch",
+      "facility_type": "Hospital",
+      "latitude": 23.268,
+      "longitude": 69.69,
+      "capacity": 150,
+      "data_label": "SIMULATED"
+    },
+    {
+      "facility_id": "FAC-REL-02",
+      "name": "Simulated Seismic Relief Camp - Kutch",
+      "facility_type": "Relief Centre",
+      "latitude": 23.23,
+      "longitude": 69.64,
+      "capacity": 400,
+      "data_label": "SIMULATED"
+    },
+    {
+      "facility_id": "FAC-HOSP-03",
+      "name": "Simulated Coastal Medical Unit - Puri",
+      "facility_type": "Hospital",
+      "latitude": 19.825,
+      "longitude": 85.845,
+      "capacity": 100,
+      "data_label": "SIMULATED"
+    },
+    {
+      "facility_id": "FAC-REL-03",
+      "name": "Simulated Cyclone Shelter - Puri",
+      "facility_type": "Relief Centre",
+      "latitude": 19.8,
+      "longitude": 85.815,
+      "capacity": 500,
+      "data_label": "SIMULATED"
+    },
+    {
+      "facility_id": "FAC-HOSP-04",
+      "name": "Simulated Delta General Hospital",
+      "facility_type": "Hospital",
+      "latitude": 17.015,
+      "longitude": 81.795,
+      "capacity": 140,
+      "data_label": "SIMULATED"
+    },
+    {
+      "facility_id": "FAC-REL-04",
+      "name": "Simulated Hill Valley Relief Post",
+      "facility_type": "Relief Centre",
+      "latitude": 31.715,
+      "longitude": 76.94,
+      "capacity": 200,
+      "data_label": "SIMULATED"
+    }
+  ]
+}
